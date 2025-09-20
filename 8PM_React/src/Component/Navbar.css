@@ -1,0 +1,28 @@
+   body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: #333;
+      padding: 10px 20px;
+    }
+    .navbar a {
+      text-decoration: none;
+      color: white;
+      padding: 8px 15px;
+      border-radius: 4px;
+      transition: 0.3s;
+    }
+    .navbar a:hover {
+      background-color: #575757;
+    }
+    .navbar .btn-add {
+      background-color: #28a745;
+      color: white;
+    }
+    .navbar .btn-add:hover {
+      background-color: #218838;
+    }
